@@ -1,39 +1,54 @@
-
-## Xin chào! Mình là sinh viên ngành Công nghệ thông tin tại **PTIT**.
-Mình quan tâm đến lập trình Backend, đặc biệt là **Java** và **Spring Boot**,
-và đang từng bước trau dồi kiến thức thông qua việc học tập cũng như thực hiện các dự án cá nhân.
-
----
+# 🧠 HỒ SƠ MẬT: [TÊN CỦA BẠN]
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXBtajZtYWhvanRmaG5oeXY1YXc1dGw3bTNjc3Vudm93YXA4bXR4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vR06hADd9NJcY/giphy.gif" alt="Luffy Gear 5" width="480">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXBtajZtYWhvanRmaG5oeXY1YXc1dGw3bTNjc3Vudm93YXA4bXR4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vR06hADd9NJcY/giphy.gif" alt="Ảnh động của tôi" width="420">
 </p>
 
-> *Hình thái của sự tự do và tiếng cười.*
-
-## Giới thiệu
-
-Gear 5 là trạng thái thức tỉnh trái ác quỷ của Monkey D. Luffy trong **One Piece**, xuất hiện trong arc Wano. Trái Gomu Gomu no Mi hóa ra là **Hito Hito no Mi, Model: Nika**, một trái ác quỷ hệ Zoan thần thoại.
-
-## Đặc điểm nổi bật
-
-| Yếu tố | Mô tả |
-|---|---|
-| Ngoại hình | Tóc và quần áo trắng, hơi nước bốc ra quanh người |
-| Sức mạnh | Cơ thể và môi trường biến dạng như hoạt hình |
-| Phong cách chiến đấu | Hài hước, tự do, đầy bất ngờ |
-| Biểu tượng | Thần Mặt Trời Nika, vị thần của sự giải phóng |
-
-## Ý nghĩa
-
-Điểm đặc biệt của Gear 5 là tinh thần **chiến đấu bằng niềm vui**. Luffy biến mọi thứ xung quanh thành "cao su", biến trận đánh thành một màn trình diễn đầy tiếng cười.
-
-## Cách thêm ảnh động
-
-1. Tìm hoặc tải một file GIF bạn có quyền sử dụng.
-2. Upload lên hosting (Imgur, GitHub repo, v.v.) hoặc để cùng thư mục với file này.
-3. Thay `LINK_GIF_CUA_BAN` ở đầu file bằng đường dẫn, ví dụ `./luffy.gif`.
+> *"Xin chào, kẻ tò mò. Bạn vừa vô tình bước vào kế hoạch thống trị thế giới của tôi."*
 
 ---
 
-*Fan page – nhân vật thuộc bản quyền của Eiichiro Oda / Shueisha / Toei Animation.*
+## 🎯 Thông tin nhận dạng
+
+| Hạng mục | Chi tiết |
+|---|---|
+| **Biệt danh** | [SGP_LOW] |
+| **Tuổi** | [Tuổi] (tâm hồn thì già hơn, trí tuệ thì vượt tuổi) |
+| **Nơi ẩn náu** | [HaNoi] |
+| **Nghề nghiệp** | [SV CNTT] |
+| **Mức độ nguy hiểm** | ★★★☆☆ (chủ yếu với ví tiền và ly cà phê) |
+
+## 🛠️ Vũ khí bí mật (kỹ năng)
+
+- 💻 [Hay nghịch máy tính]
+- 🎨 [Vẽ cực xấu]
+- 🗣️ [Ăn nói tạm ổn]
+- ☕ Biến cà phê thành năng suất (đôi khi thành lo âu)
+
+## 🌍 Kế hoạch lớn
+
+1. ~~Thống trị thế giới~~ (hoãn lại vì thiếu ngân sách)
+2. Học thêm [những gì mới mẻ]
+3. Hoàn thành [KPI lấy bằng đại học]
+4. Vẫn phải ngủ đủ giấc (bước khó nhất)
+
+## 🎮 Sở thích
+
+- [Không bỏ game P được]
+- [Oánh LQ]
+- [Đi chơi với bạn bè]
+
+## 📜 Quy tắc khi làm việc với tôi
+
+- Đừng làm phiền tôi khi chưa uống cà phê.
+- Ý tưởng hay luôn được hoan nghênh, kể cả lúc 2 giờ sáng.
+- Tôi thích sự thẳng thắn, hài hước và deadline rõ ràng.
+
+## 📡 Liên hệ
+
+- ✉️ Email: [leduyminh2006k4@gmail.com]
+- 🔗 GitHub / Facebook / LinkedIn: [https://github.com/dashboard/---https://www.facebook.com/share/1CjbkpdHV8/?mibextid=wwXIfr]
+
+---
+
+<p align="center"><i>Tài liệu này sẽ tự hủy sau 5 giây. Đùa thôi, bạn cứ đọc thoải mái. 😏</i></p>
