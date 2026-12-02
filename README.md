@@ -1,4 +1,4 @@
-# Luffy Gear 5 – Hình Thái Thần Mặt Trời Nika
+
 
 ## Về mình
 
