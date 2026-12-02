@@ -1,8 +1,5 @@
 
-
-## Về mình
-
-Xin chào! Mình là sinh viên ngành Công nghệ thông tin tại **PTIT**.
+## Xin chào! Mình là sinh viên ngành Công nghệ thông tin tại **PTIT**.
 Mình quan tâm đến lập trình Backend, đặc biệt là **Java** và **Spring Boot**,
 và đang từng bước trau dồi kiến thức thông qua việc học tập cũng như thực hiện các dự án cá nhân.
 
