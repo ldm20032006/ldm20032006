@@ -13,7 +13,7 @@
 | Hạng mục | Chi tiết |
 |---|---|
 | **Biệt danh** | [SGP_LOW] |
-| **Tuổi** | [Tuổi] (tâm hồn thì già hơn, trí tuệ thì vượt tuổi) |
+| **Tuổi** | [20] (tâm hồn thì già hơn, trí tuệ thì vượt tuổi) |
 | **Nơi ẩn náu** | [HaNoi] |
 | **Nghề nghiệp** | [SV CNTT] |
 | **Mức độ nguy hiểm** | ★★★☆☆ (chủ yếu với ví tiền và ly cà phê) |
