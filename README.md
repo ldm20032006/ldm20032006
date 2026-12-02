@@ -47,7 +47,7 @@
 ## 📡 Liên hệ
 
 - ✉️ Email: [leduyminh2006k4@gmail.com]
-- 🔗 GitHub / Facebook / LinkedIn: [https://github.com/dashboard/---https://www.facebook.com/share/1CjbkpdHV8/?mibextid=wwXIfr]
+- 🔗 GitHub / Facebook / LinkedIn: [https://github.com/dashboard/] [https://www.facebook.com/share/1CjbkpdHV8/?mibextid=wwXIfr]
 
 ---
 
