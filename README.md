@@ -1,4 +1,4 @@
-# 🧠 HỒ SƠ MẬT: [TÊN CỦA BẠN]
+# 🧠 HỒ SƠ MẬT: [Minhdzai]
 
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXBtajZtYWhvanRmaG5oeXY1YXc1dGw3bTNjc3Vudm93YXA4bXR4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vR06hADd9NJcY/giphy.gif" alt="Ảnh động của tôi" width="420">
