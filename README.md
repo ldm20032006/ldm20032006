@@ -52,3 +52,11 @@
 ---
 
 <p align="center"><i>Tài liệu này sẽ tự hủy sau 5 giây. Đùa thôi, bạn cứ đọc thoải mái. 😏</i></p>
+
+## 🐍 Snake ăn contribution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ldm20032006/ldm20032006/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ldm20032006/ldm20032006/output/github-snake.svg" />
+  <img alt="Snake ăn contribution" src="https://raw.githubusercontent.com/ldm20032006/ldm20032006/output/github-snake.svg" />
+</picture>
