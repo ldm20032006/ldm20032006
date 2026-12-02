@@ -9,8 +9,7 @@ và đang từng bước trau dồi kiến thức thông qua việc học tập 
 ---
 
 <p align="center">
-  <!-- Thay LINK_GIF_CUA_BAN bằng đường dẫn tới GIF bạn muốn dùng -->
-  <img src="[https://gifs.alphacoders.com/gifs/view/219560](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXBtajZtYWhvanRmaG5oeXY1YXc1dGw3bTNjc3Vudm93YXA4bXR4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vR06hADd9NJcY/giphy.gif)" alt="Luffy Gear 5" width="480">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXBtajZtYWhvanRmaG5oeXY1YXc1dGw3bTNjc3Vudm93YXA4bXR4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vR06hADd9NJcY/giphy.gif" alt="Luffy Gear 5" width="480">
 </p>
 
 > *Hình thái của sự tự do và tiếng cười.*
